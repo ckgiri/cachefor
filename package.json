@@ -1,6 +1,6 @@
 {
   "name": "cachefor",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "description": "Tiny in-memory cache with human-readable TTLs: cachefor('5m'). LRU max, async getOrSet with in-flight dedup, stale-while-revalidate, memoize, eviction callbacks, no timers. Zero dependencies.",
   "keywords": [
     "cache",
